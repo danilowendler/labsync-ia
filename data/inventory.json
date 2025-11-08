@@ -1,0 +1,115 @@
+{
+  "description": "Inventário atual com SKUs e parâmetros de reposição",
+  "items": [
+    {
+      "sku": "SKU-A001",
+      "name": "Reagente Químico Alpha - 1L",
+      "category": "Reagentes",
+      "stock_on_hand": 450,
+      "lead_time_days": 14,
+      "daily_usage_mean": 85.0,
+      "daily_usage_std_dev": 12.5,
+      "unit_cost": 35.50,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "ChemSupply Corp"
+    },
+    {
+      "sku": "SKU-B002",
+      "name": "Vidraria Beta - Kit Básico",
+      "category": "Equipamentos",
+      "stock_on_hand": 280,
+      "lead_time_days": 21,
+      "daily_usage_mean": 53.0,
+      "daily_usage_std_dev": 8.2,
+      "unit_cost": 112.00,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "LabGlass Inc"
+    },
+    {
+      "sku": "SKU-C003",
+      "name": "Solvente Gamma - 5L",
+      "category": "Reagentes",
+      "stock_on_hand": 820,
+      "lead_time_days": 10,
+      "daily_usage_mean": 121.0,
+      "daily_usage_std_dev": 18.0,
+      "unit_cost": 18.75,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "ChemSupply Corp"
+    },
+    {
+      "sku": "SKU-D004",
+      "name": "Pipetas Automáticas Delta",
+      "category": "Equipamentos",
+      "stock_on_hand": 150,
+      "lead_time_days": 28,
+      "daily_usage_mean": 22.0,
+      "daily_usage_std_dev": 4.5,
+      "unit_cost": 245.00,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "PrecisionTools Ltd"
+    },
+    {
+      "sku": "SKU-E005",
+      "name": "Meio de Cultura Epsilon",
+      "category": "Reagentes",
+      "stock_on_hand": 620,
+      "lead_time_days": 7,
+      "daily_usage_mean": 95.0,
+      "daily_usage_std_dev": 14.2,
+      "unit_cost": 28.50,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "BioMedia Solutions"
+    },
+    {
+      "sku": "SKU-F006",
+      "name": "Luvas Nitrilo Zeta - Caixa 100un",
+      "category": "Consumíveis",
+      "stock_on_hand": 1200,
+      "lead_time_days": 5,
+      "daily_usage_mean": 180.0,
+      "daily_usage_std_dev": 22.0,
+      "unit_cost": 42.00,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "SafetyFirst Supplies"
+    },
+    {
+      "sku": "SKU-G007",
+      "name": "Placas de Petri Eta - Pack 500",
+      "category": "Consumíveis",
+      "stock_on_hand": 380,
+      "lead_time_days": 12,
+      "daily_usage_mean": 68.0,
+      "daily_usage_std_dev": 10.5,
+      "unit_cost": 65.00,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "LabGlass Inc"
+    },
+    {
+      "sku": "SKU-H008",
+      "name": "Centrífuga Theta - Tubos 15ml",
+      "category": "Equipamentos",
+      "stock_on_hand": 95,
+      "lead_time_days": 35,
+      "daily_usage_mean": 12.0,
+      "daily_usage_std_dev": 3.2,
+      "unit_cost": 1850.00,
+      "reorder_point": 0,
+      "safety_stock": 0,
+      "supplier": "BioTech Equipment"
+    }
+  ],
+  "warehouse_config": {
+    "service_level": 0.95,
+    "z_score": 1.65,
+    "review_period_days": 7
+  }
+}
+

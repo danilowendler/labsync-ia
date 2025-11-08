@@ -1,0 +1,108 @@
+{
+  "description": "Dados de mercado - Vendas mensais por produto (36 meses)",
+  "products": [
+    {
+      "id": "PROD001",
+      "name": "Reagente Químico Alpha",
+      "category": "Reagentes",
+      "sales_history": [
+        {"month": "2022-11", "units": 1250, "revenue": 62500, "avg_price": 50.00},
+        {"month": "2022-12", "units": 1380, "revenue": 69000, "avg_price": 50.00},
+        {"month": "2023-01", "units": 1420, "revenue": 71000, "avg_price": 50.00},
+        {"month": "2023-02", "units": 1350, "revenue": 67500, "avg_price": 50.00},
+        {"month": "2023-03", "units": 1480, "revenue": 74000, "avg_price": 50.00},
+        {"month": "2023-04", "units": 1520, "revenue": 76000, "avg_price": 50.00},
+        {"month": "2023-05", "units": 1590, "revenue": 79500, "avg_price": 50.00},
+        {"month": "2023-06", "units": 1650, "revenue": 82500, "avg_price": 50.00},
+        {"month": "2023-07", "units": 1700, "revenue": 85000, "avg_price": 50.00},
+        {"month": "2023-08", "units": 1620, "revenue": 81000, "avg_price": 50.00},
+        {"month": "2023-09", "units": 1750, "revenue": 87500, "avg_price": 50.00},
+        {"month": "2023-10", "units": 1820, "revenue": 91000, "avg_price": 50.00},
+        {"month": "2023-11", "units": 1880, "revenue": 94000, "avg_price": 50.00},
+        {"month": "2023-12", "units": 1950, "revenue": 97500, "avg_price": 50.00},
+        {"month": "2024-01", "units": 2010, "revenue": 100500, "avg_price": 50.00},
+        {"month": "2024-02", "units": 1980, "revenue": 99000, "avg_price": 50.00},
+        {"month": "2024-03", "units": 2100, "revenue": 105000, "avg_price": 50.00},
+        {"month": "2024-04", "units": 2180, "revenue": 109000, "avg_price": 50.00},
+        {"month": "2024-05", "units": 2250, "revenue": 112500, "avg_price": 50.00},
+        {"month": "2024-06", "units": 2320, "revenue": 116000, "avg_price": 50.00},
+        {"month": "2024-07", "units": 2400, "revenue": 120000, "avg_price": 50.00},
+        {"month": "2024-08", "units": 2350, "revenue": 117500, "avg_price": 50.00},
+        {"month": "2024-09", "units": 2480, "revenue": 124000, "avg_price": 50.00},
+        {"month": "2024-10", "units": 2550, "revenue": 127500, "avg_price": 50.00}
+      ]
+    },
+    {
+      "id": "PROD002",
+      "name": "Vidraria Beta",
+      "category": "Equipamentos",
+      "sales_history": [
+        {"month": "2022-11", "units": 850, "revenue": 127500, "avg_price": 150.00},
+        {"month": "2022-12", "units": 920, "revenue": 138000, "avg_price": 150.00},
+        {"month": "2023-01", "units": 880, "revenue": 132000, "avg_price": 150.00},
+        {"month": "2023-02", "units": 900, "revenue": 135000, "avg_price": 150.00},
+        {"month": "2023-03", "units": 950, "revenue": 142500, "avg_price": 150.00},
+        {"month": "2023-04", "units": 980, "revenue": 147000, "avg_price": 150.00},
+        {"month": "2023-05", "units": 1020, "revenue": 153000, "avg_price": 150.00},
+        {"month": "2023-06", "units": 1050, "revenue": 157500, "avg_price": 150.00},
+        {"month": "2023-07", "units": 1080, "revenue": 162000, "avg_price": 150.00},
+        {"month": "2023-08", "units": 1040, "revenue": 156000, "avg_price": 150.00},
+        {"month": "2023-09", "units": 1120, "revenue": 168000, "avg_price": 150.00},
+        {"month": "2023-10", "units": 1150, "revenue": 172500, "avg_price": 150.00},
+        {"month": "2023-11", "units": 1200, "revenue": 180000, "avg_price": 150.00},
+        {"month": "2023-12", "units": 1250, "revenue": 187500, "avg_price": 150.00},
+        {"month": "2024-01", "units": 1280, "revenue": 192000, "avg_price": 150.00},
+        {"month": "2024-02", "units": 1260, "revenue": 189000, "avg_price": 150.00},
+        {"month": "2024-03", "units": 1320, "revenue": 198000, "avg_price": 150.00},
+        {"month": "2024-04", "units": 1380, "revenue": 207000, "avg_price": 150.00},
+        {"month": "2024-05", "units": 1420, "revenue": 213000, "avg_price": 150.00},
+        {"month": "2024-06", "units": 1460, "revenue": 219000, "avg_price": 150.00},
+        {"month": "2024-07", "units": 1500, "revenue": 225000, "avg_price": 150.00},
+        {"month": "2024-08", "units": 1480, "revenue": 222000, "avg_price": 150.00},
+        {"month": "2024-09", "units": 1550, "revenue": 232500, "avg_price": 150.00},
+        {"month": "2024-10", "units": 1600, "revenue": 240000, "avg_price": 150.00}
+      ]
+    },
+    {
+      "id": "PROD003",
+      "name": "Solvente Gamma",
+      "category": "Reagentes",
+      "sales_history": [
+        {"month": "2022-11", "units": 2100, "revenue": 52500, "avg_price": 25.00},
+        {"month": "2022-12", "units": 2250, "revenue": 56250, "avg_price": 25.00},
+        {"month": "2023-01", "units": 2180, "revenue": 54500, "avg_price": 25.00},
+        {"month": "2023-02", "units": 2200, "revenue": 55000, "avg_price": 25.00},
+        {"month": "2023-03", "units": 2350, "revenue": 58750, "avg_price": 25.00},
+        {"month": "2023-04", "units": 2400, "revenue": 60000, "avg_price": 25.00},
+        {"month": "2023-05", "units": 2480, "revenue": 62000, "avg_price": 25.00},
+        {"month": "2023-06", "units": 2550, "revenue": 63750, "avg_price": 25.00},
+        {"month": "2023-07", "units": 2620, "revenue": 65500, "avg_price": 25.00},
+        {"month": "2023-08", "units": 2580, "revenue": 64500, "avg_price": 25.00},
+        {"month": "2023-09", "units": 2700, "revenue": 67500, "avg_price": 25.00},
+        {"month": "2023-10", "units": 2780, "revenue": 69500, "avg_price": 25.00},
+        {"month": "2023-11", "units": 2850, "revenue": 71250, "avg_price": 25.00},
+        {"month": "2023-12", "units": 2920, "revenue": 73000, "avg_price": 25.00},
+        {"month": "2024-01", "units": 3000, "revenue": 75000, "avg_price": 25.00},
+        {"month": "2024-02", "units": 2950, "revenue": 73750, "avg_price": 25.00},
+        {"month": "2024-03", "units": 3100, "revenue": 77500, "avg_price": 25.00},
+        {"month": "2024-04", "units": 3200, "revenue": 80000, "avg_price": 25.00},
+        {"month": "2024-05", "units": 3280, "revenue": 82000, "avg_price": 25.00},
+        {"month": "2024-06", "units": 3350, "revenue": 83750, "avg_price": 25.00},
+        {"month": "2024-07", "units": 3450, "revenue": 86250, "avg_price": 25.00},
+        {"month": "2024-08", "units": 3400, "revenue": 85000, "avg_price": 25.00},
+        {"month": "2024-09", "units": 3550, "revenue": 88750, "avg_price": 25.00},
+        {"month": "2024-10", "units": 3650, "revenue": 91250, "avg_price": 25.00}
+      ]
+    }
+  ],
+  "market_trends": {
+    "overall_growth_rate": 0.045,
+    "seasonal_factors": {
+      "Q1": 0.95,
+      "Q2": 1.02,
+      "Q3": 1.08,
+      "Q4": 0.95
+    }
+  }
+}
+

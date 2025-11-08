@@ -1,0 +1,35 @@
+{
+  "description": "Histórico de custos mensais (24 meses)",
+  "monthly_costs": [
+    {"month": "2022-11", "raw_materials": 45000, "freight": 8500, "overhead": 12000, "labor": 28000, "total": 93500},
+    {"month": "2022-12", "raw_materials": 48000, "freight": 9200, "overhead": 12000, "labor": 28000, "total": 97200},
+    {"month": "2023-01", "raw_materials": 46500, "freight": 8800, "overhead": 12500, "labor": 29000, "total": 96800},
+    {"month": "2023-02", "raw_materials": 47200, "freight": 8900, "overhead": 12500, "labor": 29000, "total": 97600},
+    {"month": "2023-03", "raw_materials": 49800, "freight": 9400, "overhead": 12500, "labor": 29000, "total": 100700},
+    {"month": "2023-04", "raw_materials": 51000, "freight": 9600, "overhead": 13000, "labor": 30000, "total": 103600},
+    {"month": "2023-05", "raw_materials": 52500, "freight": 9900, "overhead": 13000, "labor": 30000, "total": 105400},
+    {"month": "2023-06", "raw_materials": 54200, "freight": 10200, "overhead": 13000, "labor": 30000, "total": 107400},
+    {"month": "2023-07", "raw_materials": 55800, "freight": 10500, "overhead": 13500, "labor": 31000, "total": 110800},
+    {"month": "2023-08", "raw_materials": 54500, "freight": 10300, "overhead": 13500, "labor": 31000, "total": 109300},
+    {"month": "2023-09", "raw_materials": 57200, "freight": 10800, "overhead": 13500, "labor": 31000, "total": 112500},
+    {"month": "2023-10", "raw_materials": 59000, "freight": 11100, "overhead": 14000, "labor": 32000, "total": 116100},
+    {"month": "2023-11", "raw_materials": 61000, "freight": 11500, "overhead": 14000, "labor": 32000, "total": 118500},
+    {"month": "2023-12", "raw_materials": 62800, "freight": 11800, "overhead": 14000, "labor": 32000, "total": 120600},
+    {"month": "2024-01", "raw_materials": 64500, "freight": 12100, "overhead": 14500, "labor": 33000, "total": 124100},
+    {"month": "2024-02", "raw_materials": 63800, "freight": 12000, "overhead": 14500, "labor": 33000, "total": 123300},
+    {"month": "2024-03", "raw_materials": 66500, "freight": 12500, "overhead": 14500, "labor": 33000, "total": 126500},
+    {"month": "2024-04", "raw_materials": 68800, "freight": 12900, "overhead": 15000, "labor": 34000, "total": 130700},
+    {"month": "2024-05", "raw_materials": 70500, "freight": 13200, "overhead": 15000, "labor": 34000, "total": 132700},
+    {"month": "2024-06", "raw_materials": 72300, "freight": 13600, "overhead": 15000, "labor": 34000, "total": 134900},
+    {"month": "2024-07", "raw_materials": 74800, "freight": 14000, "overhead": 15500, "labor": 35000, "total": 139300},
+    {"month": "2024-08", "raw_materials": 73500, "freight": 13800, "overhead": 15500, "labor": 35000, "total": 137800},
+    {"month": "2024-09", "raw_materials": 76800, "freight": 14400, "overhead": 15500, "labor": 35000, "total": 141700},
+    {"month": "2024-10", "raw_materials": 79200, "freight": 14800, "overhead": 16000, "labor": 36000, "total": 146000}
+  ],
+  "cost_drivers": {
+    "raw_materials_inflation": 0.038,
+    "freight_inflation": 0.042,
+    "labor_growth": 0.025
+  }
+}
+
